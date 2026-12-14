@@ -4,3 +4,4 @@
 
 - 홈페이지: https://dozin22.github.io/calendar/
 - 개인정보처리방침: https://dozin22.github.io/calendar/privacy.html
+- 서비스 약관: https://dozin22.github.io/calendar/terms.html
